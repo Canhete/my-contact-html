@@ -1,0 +1,30 @@
+h1 {
+    text-align: center;
+    align-content: center;
+    font-size: 48px;
+    height: auto;
+    margin: 20px;
+    padding: 20px;
+}
+form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 400px;
+}
+
+.questao {
+
+}
+
+.erase button {
+    back;
+}
+
+.erase button:hover {
+    
+}
+
+.submit button {
+
+}
